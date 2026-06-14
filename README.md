@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6c63ff&height=200&section=header&text=Bhavik%20Ratnottar&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%20%26%20Automation%20Enthusiast&descAlignY=58&descSize=18" width="100%"/>
+
 
 <br/>
 
