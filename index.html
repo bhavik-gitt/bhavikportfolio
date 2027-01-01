@@ -73,18 +73,13 @@
   }
   </script>
 
-  <!-- Google Fonts: Poppins (headings) · Space Grotesk (body) · JetBrains Mono (code accent) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Poppins:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="preconnect" href="https://cdn.simpleicons.org" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
-  <!-- Page intro fade overlay -->
-  <div class="page-intro" id="pageIntro" aria-hidden="true"></div>
-
   <!-- Scroll Progress Bar -->
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
@@ -200,48 +195,20 @@
         <span></span>
       </button>
     </div>
-    <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
   </nav>
   <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
 
   <!-- Hero -->
   <section class="hero">
     <!-- Starfield canvas background -->
-    <canvas class="hero-stars" id="heroStars" aria-hidden="true"></canvas>
-
-    <!-- Animated floating colour blobs -->
-    <div class="hero-shapes" aria-hidden="true">
-      <div class="hero-shape hero-shape-1"></div>
-      <div class="hero-shape hero-shape-2"></div>
-      <div class="hero-shape hero-shape-3"></div>
-      <div class="hero-shape hero-shape-4"></div>
-      <div class="hero-shape hero-shape-5"></div>
-    </div>
-
-    <!-- 3D Wireframe geometric shapes -->
-    <div class="hero-3d-shapes" aria-hidden="true">
-      <div class="geo-wrap geo-1"><div class="geo-cube"></div></div>
-      <div class="geo-wrap geo-2"><div class="geo-ring"></div></div>
-      <div class="geo-wrap geo-3"><div class="geo-diamond"></div></div>
-      <div class="geo-wrap geo-4"><div class="geo-cube"></div></div>
-      <div class="geo-wrap geo-5"><div class="geo-dot"></div></div>
-      <div class="geo-wrap geo-6"><div class="geo-dot"></div></div>
-      <div class="geo-wrap geo-7"><div class="geo-ring"></div></div>
-      <div class="geo-wrap geo-8"><div class="geo-diamond"></div></div>
-    </div>
-
     <div class="hero-content">
       <div class="hero-text">
-        <div class="hero-badge" data-animate-hero="badge">&#10024; Open to Internships &amp; Collaborations</div>
-        <p class="hero-greeting" data-animate-hero="greeting">Hello, I'm</p>
-        <h1 class="hero-name" data-animate-hero="name">
-          <span id="heroNameWrap">Bhavik Ratnottar</span>
-        </h1>
-        <p class="hero-role-line" data-animate-hero="role">
-          I'm a <span id="hero-role" class="hero-role-text"></span><span class="typing-cursor role-cursor" aria-hidden="true"></span>
-        </p>
-        <p class="hero-subtitle" data-animate-hero="subtitle">Full Stack Developer &bull; AI &amp; Automation Enthusiast</p>
-        <div class="hero-buttons" data-animate-hero="buttons">
+        <div class="hero-badge">Open to internships and collaborations</div>
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">Bhavik Ratnottar</h1>
+        <p class="hero-role-line">Full Stack Developer</p>
+        <p class="hero-subtitle">I build full-stack applications and explore practical AI solutions.</p>
+        <div class="hero-buttons">
           <a href="#projects" class="btn btn-primary">
             <span>View Projects</span>
             <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
@@ -252,17 +219,15 @@
 
       <!-- Right column: photo + social links -->
       <div class="hero-right">
-        <div class="hero-photo-wrap" data-animate-hero="photo">
+        <div class="hero-photo-wrap">
           <div class="hero-photo-ring">
             <div class="hero-photo-inner">
               <img src="https://github.com/user-attachments/assets/a450d8e6-ff05-4be7-bed2-e74cd9a3d264"
-                   class="hero-photo" alt="Bhavik Ratnottar" loading="eager" />
+                   class="hero-photo" alt="Bhavik Ratnottar" width="300" height="300" loading="eager" fetchpriority="high" decoding="async" />
             </div>
           </div>
-          <div class="hero-photo-orb hero-photo-orb-1"></div>
-          <div class="hero-photo-orb hero-photo-orb-2"></div>
           <div class="hero-photo-badge">
-            <span>&#128187;</span> Full Stack Dev
+            Full Stack Developer
           </div>
         </div>
 
@@ -280,7 +245,7 @@
         <div class="about-photo-col">
           <div class="about-photo-wrap">
             <img src="https://github.com/user-attachments/assets/a450d8e6-ff05-4be7-bed2-e74cd9a3d264"
-                 class="about-photo-img" alt="Bhavik Ratnottar" loading="lazy" />
+                 class="about-photo-img" alt="Bhavik Ratnottar" width="160" height="160" loading="lazy" decoding="async" />
             <div class="about-photo-ring-deco"></div>
           </div>
           <div class="about-name-tag">Bhavik Ratnottar</div>
@@ -326,72 +291,72 @@
       <!-- Frontend Languages & Frameworks -->
       <div class="skills-category-group" data-category="frontend">
         <div class="skills-category-header">
-          <span class="skills-cat-icon">🎨</span>
+          <span class="skills-cat-icon" aria-hidden="true">UI</span>
           <h3>Frontend Languages &amp; Frameworks</h3>
         </div>
         <div class="skills-grid">
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5 logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5 logo" loading="lazy" decoding="async" loading="lazy" decoding="async">
             <h3>HTML5</h3>
             <p>Semantic markup, accessibility, SEO best practices</p>
             <span class="skill-level advanced">Advanced</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3 logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3 logo" loading="lazy" decoding="async">
             <h3>CSS3</h3>
             <p>Flexbox, Grid, animations, responsive design</p>
             <span class="skill-level advanced">Advanced</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript logo" loading="lazy" decoding="async">
             <h3>JavaScript ES6+</h3>
             <p>DOM manipulation, async/await, modules, APIs</p>
             <span class="skill-level advanced">Advanced</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript logo" loading="lazy" decoding="async">
             <h3>TypeScript</h3>
             <p>Static typing, interfaces, generics, decorators</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React logo" loading="lazy" decoding="async">
             <h3>React.js</h3>
             <p>Hooks, context, React Router, state management</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg" alt="Angular logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg" alt="Angular logo" loading="lazy" decoding="async">
             <h3>Angular</h3>
             <p>Components, services, routing, RxJS observables</p>
             <span class="skill-level learning">Learning</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap logo" loading="lazy" decoding="async">
             <h3>Bootstrap</h3>
             <p>Responsive grid, components, utility classes</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS logo" loading="lazy" decoding="async">
             <h3>Tailwind CSS</h3>
             <p>Utility-first CSS, rapid prototyping, custom themes</p>
             <span class="skill-level beginner">Beginner</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.simpleicons.org/nextdotjs/ffffff" alt="Next.js logo">
+            <img class="skill-icon" src="https://cdn.simpleicons.org/nextdotjs/ffffff" alt="Next.js logo" loading="lazy" decoding="async">
             <h3>Next.js</h3>
             <p>SSR, SSG, API routes, file-based routing</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" alt="Sass logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" alt="Sass logo" loading="lazy" decoding="async">
             <h3>Sass / SCSS</h3>
             <p>Variables, mixins, nesting, modular stylesheets</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" alt="Vite logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" alt="Vite logo" loading="lazy" decoding="async">
             <h3>Vite</h3>
             <p>Fast builds, HMR, modern bundling for JS/TS apps</p>
             <span class="skill-level intermediate">Intermediate</span>
@@ -402,66 +367,66 @@
       <!-- Backend Languages & Frameworks -->
       <div class="skills-category-group" data-category="backend">
         <div class="skills-category-header">
-          <span class="skills-cat-icon">⚙️</span>
+          <span class="skills-cat-icon" aria-hidden="true">API</span>
           <h3>Backend Languages &amp; Frameworks</h3>
         </div>
         <div class="skills-grid">
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js logo" loading="lazy" decoding="async">
             <h3>Node.js</h3>
             <p>Server-side JS, npm, file system, event loop</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.simpleicons.org/express/ffffff" alt="Express.js logo">
+            <img class="skill-icon" src="https://cdn.simpleicons.org/express/ffffff" alt="Express.js logo" loading="lazy" decoding="async">
             <h3>Express.js</h3>
             <p>RESTful APIs, middleware, routing, authentication</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python logo" loading="lazy" decoding="async">
             <h3>Python</h3>
             <p>Scripting, data processing, AI/ML integration</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB logo" loading="lazy" decoding="async">
             <h3>MongoDB</h3>
             <p>NoSQL documents, aggregation, Mongoose ODM</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL logo" loading="lazy" decoding="async">
             <h3>MySQL</h3>
             <p>Relational DB, queries, joins, CRUD operations</p>
             <span class="skill-level beginner">Beginner</span>
           </div>
           <div class="skill-card">
-            <span class="skill-icon">🔗</span>
+            <span class="skill-icon">API</span>
             <h3>REST APIs</h3>
             <p>API design, HTTP methods, JWT authentication</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.simpleicons.org/flask/ffffff" alt="Flask logo">
+            <img class="skill-icon" src="https://cdn.simpleicons.org/flask/ffffff" alt="Flask logo" loading="lazy" decoding="async">
             <h3>Flask</h3>
             <p>Python micro-framework, routing, REST endpoints</p>
             <span class="skill-level beginner">Beginner</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" alt="Firebase logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" alt="Firebase logo" loading="lazy" decoding="async">
             <h3>Firebase</h3>
             <p>Realtime DB, Firestore, Authentication, Hosting</p>
             <span class="skill-level beginner">Beginner</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" alt="GraphQL logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" alt="GraphQL logo" loading="lazy" decoding="async">
             <h3>GraphQL</h3>
             <p>Query language, schemas, resolvers, Apollo client</p>
             <span class="skill-level learning">Learning</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL logo" loading="lazy" decoding="async">
             <h3>PostgreSQL</h3>
             <p>Relational DB, advanced queries, indexing</p>
             <span class="skill-level beginner">Beginner</span>
@@ -472,78 +437,78 @@
       <!-- Programming Language Knowledge -->
       <div class="skills-category-group" data-category="languages">
         <div class="skills-category-header">
-          <span class="skills-cat-icon">💻</span>
+          <span class="skills-cat-icon" aria-hidden="true">DEV</span>
           <h3>Programming Language Knowledge</h3>
         </div>
         <div class="skills-grid">
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript logo" loading="lazy" decoding="async">
             <h3>JavaScript</h3>
             <p>ES6+, async programming, functional patterns</p>
             <span class="skill-level advanced">Advanced</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript logo" loading="lazy" decoding="async">
             <h3>TypeScript</h3>
             <p>Static typing, interfaces, compiler options</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python logo" loading="lazy" decoding="async">
             <h3>Python</h3>
             <p>OOP, libraries, scripting, automation</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C logo" loading="lazy" decoding="async">
             <h3>C</h3>
             <p>Pointers, memory management, data structures</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++ logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++ logo" loading="lazy" decoding="async">
             <h3>C++</h3>
             <p>OOP, STL, algorithms, competitive programming</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java logo" loading="lazy" decoding="async">
             <h3>Java</h3>
             <p>OOP fundamentals, collections, basics</p>
             <span class="skill-level beginner">Beginner</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL / SQL logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL / SQL logo" loading="lazy" decoding="async">
             <h3>SQL</h3>
             <p>Complex queries, joins, aggregations, subqueries</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.simpleicons.org/gnubash/ffffff" alt="Bash logo">
+            <img class="skill-icon" src="https://cdn.simpleicons.org/gnubash/ffffff" alt="Bash logo" loading="lazy" decoding="async">
             <h3>Bash / Shell</h3>
             <p>Scripting, task automation, command-line tools</p>
             <span class="skill-level beginner">Beginner</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.simpleicons.org/rust/CE412B" alt="Rust logo">
+            <img class="skill-icon" src="https://cdn.simpleicons.org/rust/CE412B" alt="Rust logo" loading="lazy" decoding="async">
             <h3>Rust</h3>
             <p>Memory safety, ownership model, systems-level code</p>
             <span class="skill-level learning">Learning</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" alt="Go logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" alt="Go logo" loading="lazy" decoding="async">
             <h3>Go</h3>
             <p>Concurrency, goroutines, fast backend services</p>
             <span class="skill-level learning">Learning</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP logo" loading="lazy" decoding="async">
             <h3>PHP</h3>
             <p>Server-side scripting, web development basics</p>
             <span class="skill-level beginner">Beginner</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" alt="Kotlin logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" alt="Kotlin logo" loading="lazy" decoding="async">
             <h3>Kotlin</h3>
             <p>Android development, concise JVM language</p>
             <span class="skill-level learning">Learning</span>
@@ -554,66 +519,66 @@
       <!-- Tools & Other Skills -->
       <div class="skills-category-group" data-category="tools">
         <div class="skills-category-header">
-          <span class="skills-cat-icon">🔧</span>
+          <span class="skills-cat-icon" aria-hidden="true">TOOLS</span>
           <h3>Tools &amp; Other Skills</h3>
         </div>
         <div class="skills-grid">
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git logo" loading="lazy" decoding="async">
             <h3>Git &amp; GitHub</h3>
             <p>Version control, branching, pull requests, CI/CD</p>
             <span class="skill-level advanced">Advanced</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code logo" loading="lazy" decoding="async">
             <h3>VS Code</h3>
             <p>Extensions, debugging, workspace configuration</p>
             <span class="skill-level advanced">Advanced</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.simpleicons.org/postman/FF6C37" alt="Postman logo">
+            <img class="skill-icon" src="https://cdn.simpleicons.org/postman/FF6C37" alt="Postman logo" loading="lazy" decoding="async">
             <h3>Postman</h3>
             <p>API testing, collections, environments</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <span class="skill-icon">🤖</span>
+            <span class="skill-icon">AI</span>
             <h3>AI / Automation</h3>
             <p>AI agents, Gemini API, UiPath, automation workflows</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <span class="skill-icon">🔐</span>
+            <span class="skill-icon">SEC</span>
             <h3>Cybersecurity</h3>
             <p>Log analysis, IAM, incident response basics</p>
             <span class="skill-level beginner">Beginner</span>
           </div>
           <div class="skill-card">
-            <span class="skill-icon">🧩</span>
+            <span class="skill-icon">ML</span>
             <h3>Full Stack Dev</h3>
             <p>End-to-end MERN stack project development</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker logo" loading="lazy" decoding="async">
             <h3>Docker</h3>
             <p>Containers, images, Dockerfile, compose setups</p>
             <span class="skill-level beginner">Beginner</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma logo" loading="lazy" decoding="async">
             <h3>Figma</h3>
             <p>UI/UX design, prototyping, component design</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" alt="npm logo">
+            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" alt="npm logo" loading="lazy" decoding="async">
             <h3>npm / Webpack</h3>
             <p>Package management, bundling, build tooling</p>
             <span class="skill-level intermediate">Intermediate</span>
           </div>
           <div class="skill-card">
-            <img class="skill-icon" src="https://cdn.simpleicons.org/vercel/ffffff" alt="Vercel logo">
+            <img class="skill-icon" src="https://cdn.simpleicons.org/vercel/ffffff" alt="Vercel logo" loading="lazy" decoding="async">
             <h3>Vercel / Netlify</h3>
             <p>Deployment, CI/CD pipelines, serverless hosting</p>
             <span class="skill-level intermediate">Intermediate</span>
@@ -632,7 +597,7 @@
       <div class="projects-grid">
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">🚀</span>
+            <span class="project-icon">APP</span>
             <span class="project-tag">Portfolio</span>
           </div>
           <h3>Personal Portfolio Website</h3>
@@ -645,7 +610,7 @@
 
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">🧠</span>
+            <span class="project-icon">AI</span>
             <span class="project-tag">AI/ML + NLP</span>
           </div>
           <h3>AI Internship Recommendation Engine</h3>
@@ -660,7 +625,7 @@
 
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">🌤️</span>
+            <span class="project-icon">WEB</span>
             <span class="project-tag">TypeScript</span>
           </div>
           <h3>Weather App</h3>
@@ -672,7 +637,7 @@
 
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">📰</span>
+            <span class="project-icon">WEB</span>
             <span class="project-tag">React</span>
           </div>
           <h3>NewsMonkey</h3>
@@ -685,7 +650,7 @@
 
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">📓</span>
+            <span class="project-icon">APP</span>
             <span class="project-tag">React + Node.js</span>
           </div>
           <h3>iNotebook</h3>
@@ -697,7 +662,7 @@
 
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">✂️</span>
+            <span class="project-icon">APP</span>
             <span class="project-tag">React</span>
           </div>
           <h3>SnipText</h3>
@@ -709,7 +674,7 @@
 
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">🐶</span>
+            <span class="project-icon">AI</span>
             <span class="project-tag">React</span>
           </div>
           <h3>PupJoy</h3>
@@ -721,7 +686,7 @@
 
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">🤝</span>
+            <span class="project-icon">SOCIAL</span>
             <span class="project-tag">Angular + AI</span>
           </div>
           <h3>SkillBridge AI</h3>
@@ -733,7 +698,7 @@
 
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">🍽️</span>
+            <span class="project-icon">AI</span>
             <span class="project-tag">TypeScript + Gemini AI</span>
           </div>
           <h3>FoodBridge</h3>
@@ -755,7 +720,7 @@
       <div class="projects-grid">
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">🎓</span>
+            <span class="project-icon">EDU</span>
             <span class="project-tag">B.Tech IT</span>
           </div>
           <h3>Parul University</h3>
@@ -764,7 +729,7 @@
 
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">🎓</span>
+            <span class="project-icon">EDU</span>
             <span class="project-tag">Diploma</span>
           </div>
           <h3>Ganpat University</h3>
@@ -783,7 +748,7 @@
       <div class="projects-grid">
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">💼</span>
+            <span class="project-icon">WORK</span>
             <span class="project-tag">Internship</span>
           </div>
           <h3>Full Stack Developer — CodeAlpha</h3>
@@ -792,7 +757,7 @@
 
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">💼</span>
+            <span class="project-icon">WORK</span>
             <span class="project-tag">Internship</span>
           </div>
           <h3>Generative AI Intern — Prodigy InfoTech</h3>
@@ -811,7 +776,7 @@
       <div class="projects-grid">
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">📜</span>
+            <span class="project-icon">CERT</span>
             <span class="project-tag">Workshop</span>
           </div>
           <h3>Build Smarter, Scalable AI Agents with UiPath</h3>
@@ -820,7 +785,7 @@
 
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">🛡️</span>
+            <span class="project-icon">SEC</span>
             <span class="project-tag">Forage</span>
           </div>
           <h3>Deloitte Australia — Cyber Job Simulation</h3>
@@ -829,7 +794,7 @@
 
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">💻</span>
+            <span class="project-icon">DEV</span>
             <span class="project-tag">Forage</span>
           </div>
           <h3>Deloitte Australia — Technology Job Simulation</h3>
@@ -838,7 +803,7 @@
 
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">🛡️</span>
+            <span class="project-icon">SEC</span>
             <span class="project-tag">Forage</span>
           </div>
           <h3>Tata — Cybersecurity Analyst Job Simulation</h3>
@@ -847,7 +812,7 @@
 
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">🐙</span>
+            <span class="project-icon">GIT</span>
             <span class="project-tag">Skill Up</span>
           </div>
           <h3>Git – Skill Up (Nation Skill Up Program)</h3>
@@ -856,7 +821,7 @@
 
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">🤖</span>
+            <span class="project-icon">AI</span>
             <span class="project-tag">Workshop</span>
           </div>
           <h3>AI Agentforce Workshop</h3>
@@ -868,7 +833,7 @@
 
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">🎨</span>
+            <span class="project-icon">DESIGN</span>
             <span class="project-tag">Course</span>
           </div>
           <h3>Website UI/UX Designing using ChatGPT</h3>
@@ -887,7 +852,7 @@
       <div class="projects-grid">
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">🏆</span>
+            <span class="project-icon">HACK</span>
             <span class="project-tag">Hackathon</span>
           </div>
           <h3>Vadodara Hackathon 6.0 (SIH 2025 Ecosystem)</h3>
@@ -899,7 +864,7 @@
 
         <div class="project-card">
           <div class="project-header">
-            <span class="project-icon">🌐</span>
+            <span class="project-icon">WEB3</span>
             <span class="project-tag">Web3</span>
           </div>
           <h3>HackCampus Polkadot BootCamp</h3>
@@ -951,8 +916,8 @@
             <p class="social-card-desc">Open-source projects, code repositories &amp; contributions</p>
           </div>
           <div class="social-card-stats">
-            <span class="social-stat">💻 Open Source</span>
-            <span class="social-stat">🔧 Code &amp; Builds</span>
+            <span class="social-stat">Open source</span>
+            <span class="social-stat">Code and builds</span>
           </div>
         </a>
 
@@ -978,8 +943,8 @@
             <p class="social-card-desc">Professional network, experience &amp; career opportunities</p>
           </div>
           <div class="social-card-stats">
-            <span class="social-stat">🤝 Network</span>
-            <span class="social-stat">💼 Career</span>
+            <span class="social-stat">Professional network</span>
+            <span class="social-stat">Career</span>
           </div>
         </a>
 
@@ -1007,8 +972,8 @@
             <p class="social-card-desc">Direct reach for internships, collaborations &amp; inquiries</p>
           </div>
           <div class="social-card-stats">
-            <span class="social-stat">📬 Direct</span>
-            <span class="social-stat">⚡ Fast Reply</span>
+            <span class="social-stat">Direct contact</span>
+            <span class="social-stat">Quick response</span>
           </div>
         </a>
 
@@ -1016,7 +981,7 @@
 
       <!-- Bottom CTA -->
       <div class="contact-cta-row">
-        <p class="contact-cta-text">🚀 Let’s build something amazing together</p>
+        <p class="contact-cta-text">Let’s build something useful together.</p>
         <a href="mailto:bhavikratnottar071@gmail.com" class="btn btn-primary contact-cta-btn">
           Say Hello
           <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"
@@ -1029,19 +994,11 @@
 
   <footer class="footer">
     <div class="footer-inner">
-      <!-- Floating sparkles -->
-      <span class="footer-spark" aria-hidden="true"></span>
-      <span class="footer-spark" aria-hidden="true"></span>
-      <span class="footer-spark" aria-hidden="true"></span>
-      <span class="footer-spark" aria-hidden="true"></span>
-      <span class="footer-spark" aria-hidden="true"></span>
-
-      <!-- Tagline -->
-      <p class="footer-tagline-top">✦ Crafting digital experiences that inspire ✦</p>
+      <p class="footer-tagline-top">Building thoughtful software, one project at a time.</p>
 
       <!-- Animated main credit line -->
       <p class="footer-credit">
-        Made with <span class="footer-heart" aria-label="love">❤</span> by
+        Built by
         <span class="footer-name">Bhavik Ratnottar</span>
       </p>
 
@@ -1067,179 +1024,7 @@
   </button>
 
   <script>
-    /* ============================================================
-       Dark mode — always dark, no toggle
-       ============================================================ */
-    document.documentElement.setAttribute("data-theme", "dark");
-
-    /* ============================================================
-       Role typing animation
-       ============================================================ */
-    const ROLES = [
-      "Developer",
-      "Coder",
-      "Solution Builder",
-      "AI Enthusiast",
-      "Full Stack Dev",
-      "Problem Solver",
-      "Tech Innovator"
-    ];
-    let roleIdx = 0, charIdx = 0, deleting = false;
-    const roleEl = document.getElementById("hero-role");
-
-    function typeRole() {
-      if (!roleEl) return;
-      const word = ROLES[roleIdx];
-      if (deleting) {
-        charIdx--;
-        roleEl.textContent = word.substring(0, charIdx);
-        if (charIdx <= 0) {
-          deleting = false;
-          roleIdx = (roleIdx + 1) % ROLES.length;
-          setTimeout(typeRole, 400);
-          return;
-        }
-        setTimeout(typeRole, 55);
-      } else {
-        charIdx++;
-        roleEl.textContent = word.substring(0, charIdx);
-        if (charIdx === word.length) {
-          deleting = true;
-          setTimeout(typeRole, 2000);
-          return;
-        }
-        setTimeout(typeRole, 90);
-      }
-    }
-
-    /* ============================================================
-       Hero name letter-by-letter animation
-       ============================================================ */
-    function animateHeroName() {
-      const LETTER_DELAY_MS = 45;
-      const NAME_ANIMATION_START_MS = 150;
-      const wrap = document.getElementById("heroNameWrap");
-      if (!wrap) return;
-      const text = wrap.textContent;
-      wrap.textContent = "";
-      wrap.style.display = "inline";
-      [...text].forEach((ch, i) => {
-        const span = document.createElement("span");
-        span.className = "hero-name-letter";
-        span.textContent = ch === " " ? "\u00A0" : ch;
-        span.style.animationDelay = (i * LETTER_DELAY_MS + NAME_ANIMATION_START_MS) + "ms";
-        wrap.appendChild(span);
-      });
-    }
-
-    /* ============================================================
-       Hero section staggered entry animations
-       ============================================================ */
-    function runHeroAnimations() {
-      const delays = { badge: 0, greeting: 100, name: 200, role: 700, subtitle: 900, buttons: 1100, photo: 300, socials: 500 };
-      document.querySelectorAll("[data-animate-hero]").forEach(el => {
-        const key = el.dataset.animateHero;
-        const delay = delays[key] ?? 0;
-        el.style.opacity = "0";
-        el.style.transform = (key === "photo" || key === "socials") ? "translateX(40px)" : "translateY(30px)";
-        setTimeout(() => {
-          el.style.transition = "opacity 0.7s ease, transform 0.7s ease";
-          el.style.opacity = "1";
-          el.style.transform = "none";
-        }, delay);
-      });
-    }
-
-    /* ============================================================
-       Starfield canvas (with shooting stars)
-       ============================================================ */
-    function initStarfield() {
-      const canvas = document.getElementById("heroStars");
-      if (!canvas) return;
-      const ctx = canvas.getContext("2d");
-      let W, H, stars = [], shooters = [];
-
-      function resize() {
-        W = canvas.width = canvas.offsetWidth;
-        H = canvas.height = canvas.offsetHeight;
-      }
-
-      function createStars(n) {
-        stars = [];
-        for (let i = 0; i < n; i++) {
-          stars.push({
-            x: Math.random() * W,
-            y: Math.random() * H,
-            r: Math.random() * 1.4 + 0.3,
-            alpha: Math.random() * 0.7 + 0.2,
-            speed: Math.random() * 0.25 + 0.05,
-            twinkle: Math.random() * Math.PI * 2
-          });
-        }
-      }
-
-      function spawnShooter() {
-        shooters.push({
-          x: Math.random() * W,
-          y: Math.random() * H * 0.5,
-          len: Math.random() * 120 + 80,
-          speed: Math.random() * 8 + 6,
-          alpha: 1,
-          angle: Math.PI / 4 + (Math.random() - 0.5) * 0.3
-        });
-      }
-
-      function draw() {
-        ctx.clearRect(0, 0, W, H);
-        /* Regular stars */
-        stars.forEach(s => {
-          s.twinkle += 0.018;
-          const a = s.alpha * (0.6 + 0.4 * Math.sin(s.twinkle));
-          ctx.beginPath();
-          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(200,190,255,${a})`;
-          ctx.fill();
-          s.y -= s.speed;
-          if (s.y < -2) { s.y = H + 2; s.x = Math.random() * W; }
-        });
-        /* Shooting stars */
-        shooters = shooters.filter(s => s.alpha > 0.02);
-        shooters.forEach(s => {
-          const dx = Math.cos(s.angle) * s.speed;
-          const dy = Math.sin(s.angle) * s.speed;
-          const grad = ctx.createLinearGradient(s.x, s.y, s.x - Math.cos(s.angle) * s.len, s.y - Math.sin(s.angle) * s.len);
-          grad.addColorStop(0, `rgba(220,210,255,${s.alpha})`);
-          grad.addColorStop(1, `rgba(168,85,247,0)`);
-          ctx.beginPath();
-          ctx.moveTo(s.x, s.y);
-          ctx.lineTo(s.x - Math.cos(s.angle) * s.len, s.y - Math.sin(s.angle) * s.len);
-          ctx.strokeStyle = grad;
-          ctx.lineWidth = 1.5;
-          ctx.stroke();
-          s.x += dx;
-          s.y += dy;
-          s.alpha -= 0.018;
-        });
-        requestAnimationFrame(draw);
-      }
-
-      resize();
-      const STAR_COUNT = 180;
-      createStars(STAR_COUNT);
-      draw();
-      /* Spawn a shooting star every 3-7 seconds */
-      (function scheduleShooter() {
-        setTimeout(() => { spawnShooter(); scheduleShooter(); }, 3000 + Math.random() * 4000);
-      })();
-      window.addEventListener("resize", () => { resize(); createStars(STAR_COUNT); }, { passive: true });
-    }
-
     document.addEventListener("DOMContentLoaded", () => {
-      runHeroAnimations();
-      animateHeroName();
-      setTimeout(typeRole, 900);
-      initStarfield();
-
       /* ── Hamburger menu ────────────────────────────────────────────────────── */
       const hamburger = document.getElementById("hamburger");
       const navLinks  = document.getElementById("navLinks");
@@ -1281,43 +1066,6 @@
       const links = Array.from(document.querySelectorAll(".nav-links a[data-section]"));
       const sections = links.map(l => document.getElementById(l.dataset.section)).filter(Boolean);
 
-      /* ── Sliding nav indicator ──────────────────────────────────────────────── */
-      const navIndicator = document.getElementById("navIndicator");
-      const navEl = document.getElementById("navbar");
-
-      function moveIndicatorTo(el) {
-        if (!navIndicator || !navEl || !el) return;
-        if (window.innerWidth <= 1050) return;
-        const navRect = navEl.getBoundingClientRect();
-        const elRect  = el.getBoundingClientRect();
-        navIndicator.style.left   = (elRect.left - navRect.left) + "px";
-        navIndicator.style.top    = (elRect.top  - navRect.top)  + "px";
-        navIndicator.style.width  = elRect.width  + "px";
-        navIndicator.style.height = elRect.height + "px";
-        navIndicator.style.opacity = "1";
-      }
-
-      function hideIndicator() {
-        if (navIndicator) navIndicator.style.opacity = "0";
-      }
-
-      if (navLinks && navIndicator) {
-        navLinks.querySelectorAll("a").forEach(a => {
-          a.addEventListener("mouseenter", () => moveIndicatorTo(a));
-          a.addEventListener("mouseleave", () => {
-            const active = navLinks.querySelector("a.active");
-            if (active) moveIndicatorTo(active);
-            else hideIndicator();
-          });
-        });
-        // Re-position on window resize
-        window.addEventListener("resize", () => {
-          const active = navLinks.querySelector("a.active");
-          if (active) moveIndicatorTo(active);
-          else hideIndicator();
-        }, { passive: true });
-      }
-
       const observer = new IntersectionObserver((entries) => {
         const intersecting = entries.filter(e => e.isIntersecting);
         if (!intersecting.length) return;
@@ -1327,124 +1075,9 @@
         );
         links.forEach(a => a.classList.remove("active"));
         const active = links.find(a => a.dataset.section === best.target.id);
-        if (active) {
-          active.classList.add("active");
-          moveIndicatorTo(active);
-        }
+        if (active) active.classList.add("active");
       }, { rootMargin: "-45% 0px -45% 0px", threshold: 0.01 });
       sections.forEach(sec => observer.observe(sec));
-
-      /* ── Scroll-reveal animations ─────────────────────────────────────────── */
-      const revealSelectors = [
-        '.skill-card', '.project-card', '.social-card',
-        '.about-card', '.stat', '.skills-category-header'
-      ];
-      document.querySelectorAll(revealSelectors.join(', ')).forEach(el => {
-        const siblings = Array.from(el.parentElement.children);
-        const idx = siblings.indexOf(el);
-        el.setAttribute('data-animate', '');
-        el.dataset.revealDelay = String(idx * 80);
-      });
-
-      const revealObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (!entry.isIntersecting) return;
-          const el = entry.target;
-          const delay = parseInt(el.dataset.revealDelay || '0', 10);
-          const REVEAL_DURATION = 650;
-          el.style.transition = `opacity 0.65s cubic-bezier(0.22,1,0.36,1) ${delay}ms, transform 0.65s cubic-bezier(0.22,1,0.36,1) ${delay}ms`;
-          el.classList.add('visible');
-          setTimeout(() => { el.style.transition = ''; }, REVEAL_DURATION + 100 + delay);
-          revealObserver.unobserve(el);
-        });
-      }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
-      document.querySelectorAll('[data-animate]').forEach(el => revealObserver.observe(el));
-
-      /* ── Section title 3D reveal ─────────────────────────────────────────── */
-      const titleObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (!entry.isIntersecting) return;
-          entry.target.classList.add('title-anim-done');
-          titleObserver.unobserve(entry.target);
-        });
-      }, { threshold: 0.3 });
-      document.querySelectorAll('.section-title').forEach(el => titleObserver.observe(el));
-
-      /* ── Section decorative orbs ──────────────────────────────────────────── */
-      document.querySelectorAll('.section').forEach(section => {
-        const orbA = document.createElement('div');
-        orbA.className = 'section-deco-orb section-deco-orb-a';
-        orbA.setAttribute('aria-hidden', 'true');
-        const orbB = document.createElement('div');
-        orbB.className = 'section-deco-orb section-deco-orb-b';
-        orbB.setAttribute('aria-hidden', 'true');
-        section.appendChild(orbA);
-        section.appendChild(orbB);
-      });
-
-      /* ── 3D Card Tilt ─────────────────────────────────────────────────────── */
-      const isTouch = window.matchMedia('(pointer: coarse)').matches;
-      if (!isTouch) {
-        document.querySelectorAll('.skill-card, .project-card, .social-card').forEach(card => {
-          let hovering = false;
-          card.addEventListener('mouseenter', () => {
-            hovering = true;
-            card.style.transition = 'box-shadow 0.08s linear';
-          });
-          card.addEventListener('mousemove', (e) => {
-            if (!hovering) return;
-            const r = card.getBoundingClientRect();
-            const x = e.clientX - r.left, y = e.clientY - r.top;
-            const cx = r.width / 2, cy = r.height / 2;
-            const rotY = ((x - cx) / cx) * 10;
-            const rotX = -((y - cy) / cy) * 7;
-            card.style.transform = `perspective(900px) rotateX(${rotX}deg) rotateY(${rotY}deg) translateY(-8px) translateZ(10px)`;
-            card.style.boxShadow = `${-rotY * 1.5}px ${rotX * 1.5}px 36px rgba(108,99,255,0.28)`;
-          });
-          card.addEventListener('mouseleave', () => {
-            hovering = false;
-            card.style.transition = 'transform 0.5s cubic-bezier(0.22,1,0.36,1), box-shadow 0.5s ease';
-            card.style.transform = '';
-            card.style.boxShadow = '';
-            setTimeout(() => { if (!hovering) { card.style.transition = ''; } }, 520);
-          });
-        });
-      }
-
-      /* ── Custom Cursor Glow ───────────────────────────────────────────────── */
-      if (!isTouch) {
-        const glow = document.createElement('div');
-        glow.className = 'cursor-glow';
-        document.body.appendChild(glow);
-        let tX = -1000, tY = -1000, cX = -1000, cY = -1000;
-        document.addEventListener('mousemove', e => { tX = e.clientX; tY = e.clientY; }, { passive: true });
-        /* Expand glow near interactive elements */
-        const hoverEls = document.querySelectorAll('.btn, .skill-card, .project-card, .social-card, .nav-links a');
-        hoverEls.forEach(el => {
-          el.addEventListener('mouseenter', () => glow.classList.add('cursor-glow--active'));
-          el.addEventListener('mouseleave', () => glow.classList.remove('cursor-glow--active'));
-        });
-        (function glowFrame() {
-          cX += (tX - cX) * 0.1;
-          cY += (tY - cY) * 0.1;
-          glow.style.left = cX + 'px';
-          glow.style.top  = cY + 'px';
-          requestAnimationFrame(glowFrame);
-        })();
-      }
-
-      /* ── Button Ripple ────────────────────────────────────────────────────── */
-      document.querySelectorAll('.btn').forEach(btn => {
-        btn.addEventListener('click', (e) => {
-          const r = btn.getBoundingClientRect();
-          const ripple = document.createElement('span');
-          ripple.className = 'btn-ripple';
-          ripple.style.left = (e.clientX - r.left - 20) + 'px';
-          ripple.style.top  = (e.clientY - r.top  - 20) + 'px';
-          btn.appendChild(ripple);
-          ripple.addEventListener('animationend', () => ripple.remove());
-        });
-      });
 
       /* ── Scroll to Top ────────────────────────────────────────────────────── */
       const scrollTopBtn = document.getElementById('scrollTopBtn');
@@ -1457,23 +1090,6 @@
         });
       }
 
-      /* ── Hero mouse parallax on blobs ────────────────────────────────────── */
-      if (!isTouch) {
-        const heroSection = document.querySelector('.hero');
-        const shapes = heroSection ? heroSection.querySelectorAll('.hero-shape') : [];
-        heroSection && heroSection.addEventListener('mousemove', (e) => {
-          const r = heroSection.getBoundingClientRect();
-          const mx = (e.clientX - r.left) / r.width  - 0.5;
-          const my = (e.clientY - r.top)  / r.height - 0.5;
-          shapes.forEach((s, i) => {
-            const depth = (i + 1) * 0.4;
-            s.style.transform = `translate(${mx * depth * 28}px, ${my * depth * 20}px)`;
-          });
-        }, { passive: true });
-        heroSection && heroSection.addEventListener('mouseleave', () => {
-          shapes.forEach(s => { s.style.transform = ''; });
-        });
-      }
     });
   </script>
 </body>
